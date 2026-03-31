@@ -1,8 +1,6 @@
 name: ML CI Pipeline
 
-on:
-  push:
-    branches: [ "main" ]
+on: [push]
 
 jobs:
   run-ml:
@@ -20,5 +18,5 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run pipeline
+      - name: Run ML pipeline
         run: python main.py
